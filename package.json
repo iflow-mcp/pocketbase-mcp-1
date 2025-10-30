@@ -1,7 +1,10 @@
 {
-  "name": "pocketbase-server",
+  "name": "@iflow-mcp/pocketbase-mcp",
   "version": "0.1.0",
   "type": "module",
+  "bin": {
+    "pocketbase-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "prestart": "npm run build",
